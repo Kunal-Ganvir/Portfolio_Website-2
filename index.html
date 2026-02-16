@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Kunal Ganvir</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="progress-bar"></div>
+
+    <div id="Header">
+        <div class="container">
+            <nav>
+                <img src="Images/logo.png" alt="logo" class="logo">
+                <ul>
+                    <li><a href="#Header">Home</a></li>
+                    <li><a href="#About">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <button id="mode-toggle">🌑</button>
+            </nav>       
+            <div class="header-text">
+                <h1>Hi, My Name is<span> Kunal</span> <br> and i am a</h1>
+                <span id="element"></span>
+            </div>
+        </div>
+    </div>
+<!----------About----------->
+  <div id="About">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="Images/user.png">
+                </div>
+                <div class="about-col-2">
+                    <h1 class="sub">About Me</h1>
+                    <br>
+                    <p id="data">Hi I'm Kunal Ganvir, curretly pursuing B.tech in Computer Science Engineering from Ycce.
+                    </p>
+
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                        <p class="tab-links" onclick="opentab('education')">Education</p>
+                        <p class="tab-links" onclick="opentab('things')">Things I Enjoy</p>
+                    </div>
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <li><span><b>Technical Skills</b></span>
+                                <ul>
+                                    <li>Programming Languages : JavaScript, Python, C/C++</li>
+                                    <li>Frontend : HTML, CSS</li>
+                                    <li>Backend : Node.js (learning), Express.js (learning)</li>
+                                    <li>Database : MongoDB</li>
+                                    <li>Developer Tools : Git, GitHub, VS Code</li>
+                                </ul>
+                            </li>
+                            <br>
+                            <li><span><b>Soft Skills</b></span>
+                                <ul>
+                                <li>Time Management, Teamwork, Organization and Cleanliness</li>
+                            </ul>
+                            </li>
+                            <br>
+                            <li><span><b>Creative Skills</b></span>
+                            <ul>
+                                <li>Video Editing: Adobe Premiere Pro</li>
+                            </ul></li>
+                        </ul>
+                    </div>
+
+                    <div class="tab-contents" id="education">
+                        <ul>
+                            <li><span><b>Oct. 2022 – Present</b></span>
+                                <ul>
+                                    <li>Yeshwantrao Chavan College of Engineering (YCCE)</li>
+                                    <li><i>Bachelor of Technology in Computer Science and Engineering</i></li>
+                                </ul>
+                            </li>
+                            <br>
+                            <li><span><b>2020 – March 2022</b></span>
+                            <ul>
+                                <li>Shri Datta Vidya Mandir School</li>
+                                <li><i>Higher Secondary Certificate (HSC)</i></li>
+                            </ul>
+                            </li>
+                            <br>
+                            <li><span><b>2019 – March 2020</b></span>
+                            <ul>
+                                <li><i>Secondary School Certificate (SSC)</i></li>
+                            </ul></li>
+                        </ul>
+                    </div>
+
+                    <div class="tab-contents" id="things">
+                        <ul>
+                            <li>Video Editing and Cinematic Storytelling</li>
+                            <li>Cinematography</li>
+                            <li>Content Creation</li>
+                            <li>Basketball</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+<!--------------Projects------------->
+<div id="projects">
+    <div class="container">
+        <h1 class="sub">My Projects</h1>
+        <div class="project-list">
+            <div>
+                <img src="Images/artist1.png" alt="Artist PNG">
+                <h2>Artist Portfolio Builder</h2>
+                <p>A full-stack web platform that enables artists such as video editors, musicians, and photographers to create and share professional portfolios using a single link. The application features a responsive frontend for profile and portfolio display, along with secure user authentication. Backend REST APIs are developed using Node.js, Express, and MongoDB for efficient portfolio management.</p>
+                <a href="#">Learn More</a>
+            </div>
+            <div>
+                <img src="Images/ai.png" alt="AI PNG">
+                <h2>Schizophrenia Detection</h2>
+                <p>An automated system designed to detect schizophrenia through EEG signal analysis using deep learning techniques. The project involves preprocessing multi-channel EEG data, extracting relevant features, and training CNN and LSTM models for accurate classification. The system demonstrates the application of deep learning in medical diagnosis support.</p>
+                <a href="#">Learn More</a>
+            </div>
+        </div>
+    </div>
+</div>
+<!--------------Contact------------->
+<div id="contact">
+    <div class="container">
+        <div class="row">
+            <div class="contact-left">
+                <h1 class="sub">Contact Me</h1>
+                <p><img src="Images/gmail.png">kunalganvir044@gmail.com</p>
+                <p><img src="Images/call.png">+91 7030582059</p>
+                <div class="social-icons">
+                    <a href="https://www.instagram.com/kunal_ganvir_/" target="main"><img src="Images/instagram.png" alt="Instagram"></a>
+                    <a href="https://www.linkedin.com/in/kunalganvir" target="main"><img src="Images/linkedin.png" alt="LinkedIn"></a>
+                    <a href="https://www.youtube.com/@Kunalganvir_" target="main"><img src="Images/youtube.png" alt="Youtube"></a>
+                </div>
+                <a href="Images/Kunal_Resume (3).pdf" target="_blank" class="btn">Resume</a>
+            </div>
+            <div class="contact-right">
+                <form>
+                    <input type="text" name="Name" placeholder="Enter Your Name" required>
+                    <input type="email" name="Email" placeholder="Enter Your Email" required>
+                    <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                    <button type="submit" class="btn2">Submit</button>
+                </form>
+            </div>    
+        </div>
+    </div>
+    <div class="copyright">
+        <p>copyright © Kunal. Made with Hard Work 💻 by Kunal Ganvir</p>
+    </div>
+</div>
+
+    <script>
+        var tablinks = document.getElementsByClassName("tab-links");
+        var tabcontents = document.getElementsByClassName("tab-contents");
+
+        function opentab(tabname){
+            for( tablink of tablinks){
+                tablink.classList.remove("active-link");
+            }
+              for(tabcontent of tabcontents){
+                tabcontent.classList.remove("active-tab");
+            }
+            event.currentTarget.classList.add("active-link");
+            document.getElementById(tabname).classList.add("active-tab");
+    }
+    </script>
+    <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
+    <script>
+    var typed = new Typed('#element', {
+      strings: ['Web Developer!', 'Video Editor!','Cinematographer!'],
+      typeSpeed: 50,
+    });
+  </script>
+
+  <script>
+    const toggle = document.getElementById("mode-toggle");
+
+    toggle.onclick = function(){
+        document.body.classList.toggle("light-theme");
+
+        if(document.body.classList.contains("light-theme")){
+            toggle.innerHTML = "☀️";
+        } else {
+            toggle.innerHTML = "🌑";
+        }
+    }
+</script>
+<script src="https://unpkg.com/scrollreveal"></script>
+<script>
+    ScrollReveal().reveal('.header-text', {
+        delay: 200,
+        distance: '50px',
+        duration: 1000,
+        origin: 'bottom'
+    });
+
+    ScrollReveal().reveal('.about-col-1, .about-col-2', {
+        delay: 200,
+        distance: '50px',
+        duration: 1000,
+        origin: 'left',
+        interval: 200
+    });
+
+    ScrollReveal().reveal('.project-list div', {
+        delay: 200,
+        distance: '50px',
+        duration: 1000,
+        origin: 'bottom',
+        interval: 200
+    });
+
+    ScrollReveal().reveal('.contact-left, .contact-right', {
+        delay: 200,
+        distance: '50px',
+        duration: 1000,
+        origin: 'right',
+        interval: 200
+    });
+</script>
+<script>
+window.onscroll = function(){
+    let winScroll = document.documentElement.scrollTop;
+    let height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+    let scrolled = (winScroll / height) * 100;
+    document.getElementById("progress-bar").style.width = scrolled + "%";
+}
+</script>
+</body>
+</html>
